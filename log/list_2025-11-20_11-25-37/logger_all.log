@@ -1,0 +1,156 @@
+[0.210s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '-p', '--base-paths', '/home/sangbum/H-Mobility-Autonomous-driving']
+[0.210s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['/home/sangbum/H-Mobility-Autonomous-driving'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=False, paths_only=True, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x74e5c8b51630>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x74e5c8b50580>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x74e5c8b50580>>, mixin_verb=('list',))
+[0.423s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.423s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.423s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.423s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.423s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.423s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/sangbum/H-Mobility-Autonomous-driving'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extensions ['ignore', 'ignore_ament_install']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extension 'ignore'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extension 'ignore_ament_install'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extensions ['colcon_pkg']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extension 'colcon_pkg'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extensions ['colcon_meta']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extension 'colcon_meta'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extension 'ros'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extensions ['cmake', 'python']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extension 'cmake'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extension 'python'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extensions ['python_setup_py']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving) by extension 'python_setup_py'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/log) by extensions ['ignore', 'ignore_ament_install']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/log) by extension 'ignore'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/log) ignored
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extensions ['ignore', 'ignore_ament_install']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extension 'ignore'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extension 'ignore_ament_install'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extensions ['colcon_pkg']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extension 'colcon_pkg'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extensions ['colcon_meta']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extension 'colcon_meta'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extensions ['ros']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extension 'ros'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extensions ['cmake', 'python']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extension 'cmake'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extension 'python'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extensions ['python_setup_py']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src) by extension 'python_setup_py'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extension 'ignore'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extension 'ignore_ament_install'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extensions ['colcon_pkg']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extension 'colcon_pkg'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extensions ['colcon_meta']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extension 'colcon_meta'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extensions ['ros']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg) by extension 'ros'
+[0.450s] DEBUG:colcon.colcon_core.package_identification:Package '/home/sangbum/H-Mobility-Autonomous-driving/src/camera_perception_pkg' with type 'ros.ament_python' and name 'camera_perception_pkg'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extensions ['ignore', 'ignore_ament_install']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extension 'ignore'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extension 'ignore_ament_install'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extensions ['colcon_pkg']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extension 'colcon_pkg'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extensions ['colcon_meta']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extension 'colcon_meta'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extensions ['ros']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extension 'ros'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extensions ['cmake', 'python']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extension 'cmake'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extension 'python'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extensions ['python_setup_py']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control) by extension 'python_setup_py'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extensions ['ignore', 'ignore_ament_install']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extension 'ignore'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extension 'ignore_ament_install'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extensions ['colcon_pkg']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extension 'colcon_pkg'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extensions ['colcon_meta']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extension 'colcon_meta'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extensions ['ros']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extension 'ros'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extensions ['cmake', 'python']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extension 'cmake'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extension 'python'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extensions ['python_setup_py']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/check_variable_resistor) by extension 'python_setup_py'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extensions ['ignore', 'ignore_ament_install']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extension 'ignore'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extension 'ignore_ament_install'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extensions ['colcon_pkg']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extension 'colcon_pkg'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extensions ['colcon_meta']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extension 'colcon_meta'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extensions ['ros']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extension 'ros'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extensions ['cmake', 'python']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extension 'cmake'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extension 'python'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extensions ['python_setup_py']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/control/driving) by extension 'python_setup_py'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extensions ['ignore', 'ignore_ament_install']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extension 'ignore'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extension 'ignore_ament_install'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extensions ['colcon_pkg']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extension 'colcon_pkg'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extensions ['colcon_meta']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extension 'colcon_meta'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extensions ['ros']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extension 'ros'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extensions ['cmake', 'python']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extension 'cmake'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extension 'python'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extensions ['python_setup_py']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/data_collection) by extension 'python_setup_py'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extension 'ignore'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extension 'ignore_ament_install'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extensions ['colcon_pkg']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extension 'colcon_pkg'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extensions ['colcon_meta']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extension 'colcon_meta'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extensions ['ros']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg) by extension 'ros'
+[0.457s] DEBUG:colcon.colcon_core.package_identification:Package '/home/sangbum/H-Mobility-Autonomous-driving/src/decision_making_pkg' with type 'ros.ament_python' and name 'decision_making_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extension 'ignore'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extension 'ignore_ament_install'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extension 'colcon_meta'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extensions ['ros']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg) by extension 'ros'
+[0.459s] DEBUG:colcon.colcon_core.package_identification:Package '/home/sangbum/H-Mobility-Autonomous-driving/src/interfaces_pkg' with type 'ros.ament_cmake' and name 'interfaces_pkg'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extension 'ignore'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extension 'ignore_ament_install'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extensions ['colcon_pkg']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extension 'colcon_pkg'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extensions ['colcon_meta']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extension 'colcon_meta'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extensions ['ros']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg) by extension 'ros'
+[0.462s] DEBUG:colcon.colcon_core.package_identification:Package '/home/sangbum/H-Mobility-Autonomous-driving/src/launch_pkg' with type 'ros.ament_python' and name 'launch_pkg'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extension 'ignore'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extension 'ignore_ament_install'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extensions ['colcon_pkg']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extension 'colcon_pkg'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extensions ['colcon_meta']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extension 'colcon_meta'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extensions ['ros']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg) by extension 'ros'
+[0.464s] DEBUG:colcon.colcon_core.package_identification:Package '/home/sangbum/H-Mobility-Autonomous-driving/src/lidar_perception_pkg' with type 'ros.ament_python' and name 'lidar_perception_pkg'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extension 'ignore'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extension 'ignore_ament_install'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extensions ['colcon_pkg']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extension 'colcon_pkg'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extensions ['colcon_meta']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extension 'colcon_meta'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extensions ['ros']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg) by extension 'ros'
+[0.466s] DEBUG:colcon.colcon_core.package_identification:Package '/home/sangbum/H-Mobility-Autonomous-driving/src/serial_communication_pkg' with type 'ros.ament_python' and name 'serial_communication_pkg'
+[0.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
